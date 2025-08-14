@@ -1,0 +1,5 @@
+pandas
+matplotlib
+requests
+jcamp-dx
+rdkit-pypi

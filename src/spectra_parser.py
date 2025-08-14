@@ -55,3 +55,30 @@ def process_all_jdx_files(folder_path):
             else:
                 print(f"Skipping: {filename}")
     return parsed_data
+
+def parse_spectrum_file(filepath):
+    """
+    Parse a JCAMP-DX .jdx file and return x and y values.
+    """
+    x_values = []
+    y_values = []
+    with open(filepath, "r", encoding="latin-1", errors="ignore") as file:
+        lines = file.readlines()
+        data_started = False
+        for line in lines:
+            line = line.strip()
+            if line.startswith("##XYDATA="):
+                data_started = True
+                continue
+            if data_started:
+                if line.startswith("##END="):
+                    break
+                parts = line.split()
+                if len(parts) >= 2:
+                    try:
+                        x_values.append(float(parts[0]))
+                        y_values.append(float(parts[1]))
+                    except ValueError:
+                        pass
+    return x_values, y_values
+

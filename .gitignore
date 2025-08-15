@@ -1,6 +1,22 @@
-.venv/
+# Python
 __pycache__/
-*.parquet
-data/raw/*
-.ipynb_checkpoints/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+*.log
 
+# Jupyter
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# Data (keep tiny samples only)
+data/raw/*
+!data/raw/README.md
+data/processed/*
+!data/processed/README.md
+
+# Outputs
+outputs/
+plots/*.svg

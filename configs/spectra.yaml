@@ -1,0 +1,14 @@
+data:
+  spectra_parquet: data/processed/parsed_spectra.parquet
+
+features:
+  top_n_peaks: 5
+  peak_height_threshold: 0.2
+  peak_min_distance: 8
+
+clustering:
+  method: kmeans
+  n_clusters: 3
+
+plots:
+  normalize_versions: [false, true]

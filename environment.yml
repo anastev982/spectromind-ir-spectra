@@ -1,0 +1,11 @@
+name: spectromind
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - jupyterlab
+  - ipykernel
+  - make
+  - pip:
+      - -r requirements.txt

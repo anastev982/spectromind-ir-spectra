@@ -1,0 +1,7 @@
+{
+    "python.defaultInterpreterPath": "/home/paunica/miniconda3/envs/spectromind/bin/python",
+    "python.terminal.activateEnvironment": true,
+    "python.analysis.extraPaths": [
+        "${workspaceFolder}/src"
+    ]
+}

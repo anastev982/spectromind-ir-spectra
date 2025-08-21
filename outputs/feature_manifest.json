@@ -1,0 +1,22 @@
+{
+  "features": [
+    "wn_1",
+    "wn_2",
+    "wn_3",
+    "wn_4",
+    "wn_5",
+    "I_1",
+    "I_2",
+    "I_3",
+    "I_4",
+    "I_5"
+  ],
+  "topN": 5,
+  "random_state": 42,
+  "shapes": {
+    "train": 7,
+    "val": 2,
+    "test": 2,
+    "n_features": 10
+  }
+}

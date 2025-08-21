@@ -1,0 +1,12 @@
+file_id,cluster_pred,confidence,low_confidence
+1-Butanol.jdx,1,0.635,True
+Benzene-Chloro.jdx,0,0.985,False
+Benzene-Nitro.jdx,1,0.6625,True
+Benzoic-Acid.jdx,0,0.965,False
+Carbon-Tetrachloride.jdx,0,0.98,False
+Cyclohexane.jdx,0,0.985,False
+Limonene.jdx,0,0.9825,False
+Methylene-Chloride.jdx,0,0.995,False
+Napthalene.jdx,0,1.0,False
+Trichloromethane.jdx,0,0.995,False
+p-Xylene.jdx,0,0.995,False

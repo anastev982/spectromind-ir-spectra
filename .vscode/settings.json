@@ -1,6 +1,10 @@
 {
     "python.defaultInterpreterPath": "/home/paunica/miniconda3/envs/spectromind/bin/python",
+    "python.analysis.typeCheckingMode": "off",
     "python.terminal.activateEnvironment": true,
+    "python.analysis.diagnosticSeverityOverrides": {
+        "reportGeneralTypeIssues": "none"
+    },
     "python.analysis.extraPaths": [
         "${workspaceFolder}/src"
     ]

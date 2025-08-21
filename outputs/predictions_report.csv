@@ -1,0 +1,12 @@
+file_id,cluster_pred,confidence,low_confidence,wavenumber1,wavenumber2,wavenumber3,intensity1,intensity2,intensity3
+1-Butanol.jdx,1,0.635,True,2930.0,1050.0,1370.0,5524.0,2294.3,1115.3
+Benzene-Chloro.jdx,0,0.985,False,490.0,550.0,3390.0,1.0,0.9,0.9
+Benzene-Nitro.jdx,1,0.6625,True,1490.0,770.0,1290.0,1909.7,990.7,630.1
+Benzoic-Acid.jdx,0,0.965,False,3617.9,3535.5,3763.8,1.0,1.0,1.0
+Carbon-Tetrachloride.jdx,0,0.98,False,832.0,942.0,1177.0,0.9,0.9,0.9
+Cyclohexane.jdx,0,0.985,False,2115.0,1506.1,1480.0,0.9,0.9,0.9
+Limonene.jdx,0,0.9825,False,662.0,612.0,732.0,1.0,1.0,1.0
+Methylene-Chloride.jdx,0,0.995,False,1228.0,1308.0,798.0,0.9,0.9,0.9
+Napthalene.jdx,0,1.0,False,1053.9,2352.7,1470.9,1.0,1.0,1.0
+Trichloromethane.jdx,0,0.995,False,539.5,2033.9,2568.2,1.0,1.0,1.0
+p-Xylene.jdx,0,0.995,False,529.3,2030.5,2240.8,1.0,0.9,0.9

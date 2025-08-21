@@ -1,0 +1,12 @@
+file_id,cluster_pred,confidence
+1-Butanol.jdx,0,0.9825
+Benzene-Chloro.jdx,0,0.9825
+Benzene-Nitro.jdx,0,0.975
+Benzoic-Acid.jdx,0,0.9825
+Carbon-Tetrachloride.jdx,0,0.9825
+Cyclohexane.jdx,0,0.9825
+Limonene.jdx,0,0.9825
+Methylene-Chloride.jdx,0,0.9825
+Napthalene.jdx,0,0.9825
+Trichloromethane.jdx,0,0.9825
+p-Xylene.jdx,0,0.9825
